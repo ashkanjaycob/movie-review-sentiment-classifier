@@ -30,3 +30,28 @@ python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
+
+## Project structure
+
+```text
+.
+├── README.md              project overview, roadmap, how to run
+├── requirements.txt       Python packages
+├── docs/
+│   └── decisions.md       why we made each choice (data source, labels)
+├── steps/                 one numbered script per step, run in order
+│   ├── 04_explore_data.py       look at SST-5
+│   ├── 05_prepare_labels.py     5 labels -> 3 classes, save CSV files
+│   └── 06_baseline_majority.py  the "always guess the most common class" baseline
+└── data/                  generated CSV files (not in Git)
+```
+
+## How to run
+
+Run every script from the project root, in order:
+
+```bash
+python steps/04_explore_data.py
+python steps/05_prepare_labels.py     # creates data/train.csv, validation.csv, test.csv
+python steps/06_baseline_majority.py  # needs the CSV files from step 5
+```

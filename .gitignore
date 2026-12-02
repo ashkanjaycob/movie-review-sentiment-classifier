@@ -1,2 +1,12 @@
+# Editor settings
 .vscode/
+
+# Generated data (recreate with steps/05_prepare_labels.py)
 data/
+
+# Python
+.venv/
+__pycache__/
+
+# Secrets (for example the TMDB API key later)
+.env

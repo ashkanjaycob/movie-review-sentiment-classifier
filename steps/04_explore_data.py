@@ -1,4 +1,11 @@
-"""Load the SST-5 sentiment dataset and print a readable summary of it."""
+"""
+Step 4: Load the SST-5 sentiment dataset and print a readable summary of it.
+
+Input : SST-5 from Hugging Face
+Output: printed report only (split sizes, example sentences, label counts)
+
+Run (from the project root):  python steps/04_explore_data.py
+"""
 
 import textwrap
 
